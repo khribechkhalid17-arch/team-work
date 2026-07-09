@@ -1,0 +1,1 @@
+Book app aims to provide an efficient and user-friendly platform for managing books and their online operations. It empowers owners to easily add, manage books while offering customers a seamless experience it's code we did as a team .
